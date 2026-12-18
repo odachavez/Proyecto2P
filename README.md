@@ -28,7 +28,7 @@ La interfaz gráfica está construida con **Dear ImGui**, **GLFW** y **OpenGL**.
 ## Estructura del proyecto
 
 ```text
-AVL_Visualizer/
+Proyecto2P/
 │
 ├── AVL/
 │   ├── arbol_avl.cpp
@@ -140,7 +140,7 @@ Puedes obtener el proyecto de dos maneras:
 **Opción 1: Clonar el repositorio**
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/odachavez/Proyecto2P.git
 ```
 
 **Opción 2: Descargar como ZIP**
@@ -219,7 +219,7 @@ Antes de continuar, comprueba que las bibliotecas estén ubicadas correctamente.
 La estructura general debe ser similar a esta:
 
 ```text
-AVL_Visualizer/
+Proyecto2P/
 │
 ├── AVL/
 ├── interfaz/
@@ -349,13 +349,7 @@ Una vez verificadas las configuraciones:
 
 Si después de realizar estas comprobaciones el proyecto sigue sin compilar, verifica los mensajes de error generados por Code::Blocks para identificar qué dependencia o configuración está fallando.
 
-## Créditos
-
-Proyecto integrador desarrollado para la asignatura **Estructura de Datos**, con fines académicos.
-
-El objetivo principal es aplicar los conocimientos sobre estructuras de datos no lineales mediante la implementación de árboles AVL y ofrecer una herramienta visual e interactiva que facilite la comprensión de sus operaciones, recorridos, factores de equilibrio y rotaciones.
-
-### Tecnologías utilizadas
+## Tecnologías utilizadas
 
 - C++14
 - Dear ImGui
@@ -366,4 +360,3 @@ El objetivo principal es aplicar los conocimientos sobre estructuras de datos no
 
 ---
 
-**Desarrollado como proyecto académico.**
