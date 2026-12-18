@@ -38,6 +38,10 @@ Proyecto2P/
 │   ├── nodo.h
 │   └── resultados.h
 │
+├── interfaz/
+│   ├── interfaz_avl.cpp
+│   └── interfaz_avl.h
+│
 ├── external/
 │   └── README.md
 │
@@ -66,16 +70,24 @@ Las bibliotecas externas GLFW y Dear ImGui no se incluyen en el repositorio. Cad
 | `estructuras_aux.h` | Cabecera | Define las estructuras auxiliares `ColaNodos` y `PilaNodos`, utilizadas para gestionar nodos durante los recorridos por anchura (BFS) y profundidad (DFS). |
 | `resultados.h` | Cabecera | Define las estructuras `ResultadoOperacion`, `PasoRotacion` y `ResultadoBalanceo`, utilizadas para almacenar mensajes, caminos, nodos visitados y pasos de rotación. |
 
-### Interfaz gráfica y configuración
+### Interfaz gráfica (`interfaz/`)
 
 | Archivo | Tipo | Descripción |
 |---|---|---|
-| `main.cpp` | Implementación | Contiene el punto de entrada del programa y la interfaz gráfica. Gestiona los controles, la representación visual del árbol, las animaciones, las notificaciones, el historial y la interacción con la clase `ArbolAVL`. |
+| `interfaz_avl.h` | Cabecera | Declara las funciones y elementos necesarios para inicializar y ejecutar la interfaz gráfica del visualizador AVL. |
+| `interfaz_avl.cpp` | Implementación | Implementa la interfaz gráfica con Dear ImGui, GLFW y OpenGL. Gestiona los controles, la representación visual del árbol, las animaciones, las notificaciones, el historial y la interacción con la clase `ArbolAVL`. |
+
+### Punto de entrada y configuración
+
+| Archivo | Tipo | Descripción |
+|---|---|---|
+| `main.cpp` | Implementación | Contiene el punto de entrada del programa (`main`), encargado de iniciar la aplicación y llamar al módulo de la interfaz gráfica. |
 | `AVL_Visualizer.cbp` | Proyecto Code::Blocks | Define los objetivos Debug y Release, el estándar C++14, las rutas de inclusión, las bibliotecas y los archivos fuente que deben compilarse. |
 | `fonts/Inter-Regular.ttf` | Fuente tipográfica | Variante regular de la tipografía Inter utilizada en la interfaz. |
 | `fonts/Inter-Bold.ttf` | Fuente tipográfica | Variante negrita de la tipografía Inter utilizada en títulos y elementos destacados. |
 | `external/README.md` | Documentación | Contiene las indicaciones sobre las dependencias externas necesarias. |
 | `.gitignore` | Configuración Git | Evita subir archivos generados durante la compilación, ejecutables, objetos, bibliotecas descargadas y configuraciones locales. |
+
 
 ## Limitaciones del programa
 
