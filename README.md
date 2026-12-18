@@ -176,7 +176,8 @@ GLFW es la biblioteca encargada de gestionar las ventanas, entradas del usuario 
 1. Ingresa a la página oficial: https://www.glfw.org/download.html
 2. Descarga la distribución precompilada para Windows de 64 bits compatible con MinGW-w64.
 3. Extrae el archivo descargado.
-4. Copia las carpetas `include/` y `lib-mingw-w64/` dentro de `external/glfw/`.
+4. Entra a a carpeta con el nombre `glfw-3.5.1.bin.WIN64/`.
+5. Copia las carpetas `include/` y `lib-mingw-w64/` dentro de `external/glfw/`.
 
 La estructura debe quedar de la siguiente manera:
 
