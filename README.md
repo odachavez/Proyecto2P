@@ -1,5 +1,12 @@
 # AVL Visualizer (Visualizador Árboles AVL)
 
+[![Proyecto](https://img.shields.io/badge/Proyecto-%C3%81rboles%20AVL-198754.svg)]()
+[![Lenguaje](https://img.shields.io/badge/C%2B%2B-17-00599C.svg?logo=c%2B%2B&logoColor=white)]()
+[![IDE](https://img.shields.io/badge/IDE-Code%3A%3ABlocks%20%7C%20MinGW-2EA44F.svg)]()
+[![Interfaz](https://img.shields.io/badge/UI-Dear%20ImGui%20%2B%20OpenGL3-1A73E8.svg)]()
+[![Gráficos](https://img.shields.io/badge/Gr%C3%A1ficos-GLFW-8A2BE2.svg)]()
+[![Estructura](https://img.shields.io/badge/Estructura-%C3%81rbol%20Binario%20AVL-198754.svg)]()
+
 Aplicación de escritorio desarrollada en C++ para construir, explorar y visualizar árboles binarios de búsqueda AVL. El programa permite insertar y eliminar claves, buscar valores, mostrar recorridos, consultar factores de equilibrio y ejecutar el balanceo mediante rotaciones.
 
 La interfaz gráfica está construida con **Dear ImGui**, **GLFW** y **OpenGL**. El proyecto está preparado para abrirse y compilarse desde Code::Blocks (`AVL_Visualizer.cbp`) en Windows de 64 bits con GNU GCC/MinGW-w64.
