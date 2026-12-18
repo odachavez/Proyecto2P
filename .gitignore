@@ -1,0 +1,44 @@
+
+# Archivos compilados
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Archivos de depuración
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.dSYM/
+
+# Carpetas de compilación
+bin/
+build/
+dist/
+Debug/
+Release/
+
+# Archivos temporales y de respaldo
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración personal del editor
+*.layout
+*.depend
+
+# Code::Blocks: conservar el proyecto (.cbp),
+# pero ignorar archivos de usuario
+*.workspace
