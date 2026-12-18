@@ -1,0 +1,4 @@
+### AQUÍ VAN LAS LIBRERIAS
+
+- GLFW
+- Dear ImGui
