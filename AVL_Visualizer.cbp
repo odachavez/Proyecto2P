@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="AVL_Visualizer" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/AVL_Visualizer" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-std=c++14" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/AVL_Visualizer" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-std=c++14" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+			<Add directory="external/imgui" />
+			<Add directory="external/imgui/backends" />
+			<Add directory="external/glfw/include" />
+			<Add directory="AVL" />
+			<Add directory="interfaz" />
+		</Compiler>
+		<Linker>
+			<Add library="glfw3" />
+			<Add library="opengl32" />
+			<Add library="gdi32" />
+			<Add library="user32" />
+			<Add library="imm32" />
+			<Add directory="external/glfw/lib-mingw-w64" />
+		</Linker>
+		<Unit filename="AVL/arbol_avl.cpp" />
+		<Unit filename="external/imgui/backends/imgui_impl_glfw.cpp" />
+		<Unit filename="external/imgui/backends/imgui_impl_opengl3.cpp" />
+		<Unit filename="external/imgui/imgui.cpp" />
+		<Unit filename="external/imgui/imgui_draw.cpp" />
+		<Unit filename="external/imgui/imgui_tables.cpp" />
+		<Unit filename="external/imgui/imgui_widgets.cpp" />
+		<Unit filename="interfaz/interfaz_avl.h" />
+		<Unit filename="interfaz/interfaz_avl.cpp" />
+		<Unit filename="main.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
