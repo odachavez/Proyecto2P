@@ -351,7 +351,7 @@ Una vez verificadas las configuraciones:
 4. Espera a que finalice la compilación.
 5. Si no aparecen errores, ejecuta el programa.
 
-**Importante:** ejecuta el programa desde la carpeta raíz `AVL_Visualizer`, para que pueda localizar correctamente los archivos de tipografía almacenados en `fonts/`.
+**Importante:** ejecuta el programa desde la carpeta raíz `Proyecto2P`, para que pueda localizar correctamente los archivos de tipografía almacenados en `fonts/`.
 
 ## Solución de problemas frecuentes
 
