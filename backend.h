@@ -40,6 +40,7 @@ static LRESULT WINAPI procesarMensajes(HWND hWnd, UINT msg, WPARAM wParam, LPARA
     if (msg == WM_SYSCOMMAND && (wParam & 0xfff0) == SC_KEYMENU)
         return 0;
     if (msg == WM_DESTROY) {
+        g_cerrar = true;
         ::PostQuitMessage(0);
         return 0;
     }
